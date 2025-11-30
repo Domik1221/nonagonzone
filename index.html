@@ -7,10 +7,10 @@
     <link rel="icon" href="https://www.svgrepo.com/show/528359/snowflake.svg" type="image/svg+xml">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700;900&family=Montserrat:wght@300;400;700&display=swap');
 
         body {
-            font-family: 'Roboto', sans-serif;
+            font-family: 'Montserrat', sans-serif;
             background-color: #020617;
             color: #e0e0e0;
             overflow-x: hidden;
@@ -19,7 +19,7 @@
         }
 
         h1, h2, h3, .brand-font {
-            font-family: 'Orbitron', sans-serif;
+            font-family: 'Exo 2', sans-serif;
         }
 
         /* Aurora Background Animation */
@@ -167,8 +167,14 @@
                         </span>
                     </div>
                 </div>
-                <div class="hidden md:block">
-                    
+                <div class="hidden md:flex items-center space-x-4">
+                    <div id="lang-switcher" class="flex items-center space-x-2 cursor-pointer">
+                        <span class="lang-option text-white font-bold" data-lang="ru">RU</span>
+                        <div class="w-8 h-4 bg-gray-600 rounded-full p-1 flex items-center">
+                            <div id="lang-indicator" class="w-3 h-3 bg-white rounded-full transform transition-transform"></div>
+                        </div>
+                        <span class="lang-option text-gray-400" data-lang="en">EN</span>
+                    </div>
                 </div>
                 <div class="-mr-2 flex md:hidden">
                     <button type="button" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-white/10 focus:outline-none">
@@ -197,7 +203,7 @@
                 <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-sky-200 to-sky-500 block mt-2 filter drop-shadow-[0_0_30px_rgba(14,165,233,0.3)]">ZONE</span>
             </h1>
             
-            <p class="text-lg md:text-2xl text-blue-100/70 mb-16 max-w-3xl mx-auto font-light leading-relaxed drop-shadow-md">
+            <p data-translate="hero_description" class="text-lg md:text-2xl text-blue-100/70 mb-16 max-w-3xl mx-auto font-light leading-relaxed drop-shadow-md">
                 Уникальное ПО с огромным функционалом и отзывчивой командой техподдержки.
             </p>
 
@@ -205,8 +211,8 @@
             <a href="https://forum.nonagonzone.ru/" target="_blank" class="btn-frost group relative inline-flex items-center justify-center px-16 py-8 overflow-hidden rounded-2xl transition-all duration-300">
                 <span class="absolute inset-0 w-full h-full bg-gradient-to-br from-sky-400/20 to-blue-600/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
                 <span class="relative flex flex-col items-center gap-1">
-                    <span class="brand-font text-2xl md:text-3xl font-bold text-white tracking-widest drop-shadow-lg">ВХОД НА ФОРУМ</span>
-                    <span class="text-[10px] uppercase tracking-[0.3em] text-sky-200/80">Присоединиться к сообществу</span>
+                    <span data-translate="forum_button" class="brand-font text-2xl md:text-3xl font-bold text-white tracking-widest drop-shadow-lg">ВХОД НА ФОРУМ</span>
+                    <span data-translate="forum_sub_button" class="text-[10px] uppercase tracking-[0.3em] text-sky-200/80">Присоединиться к сообществу</span>
                 </span>
             </a>
         </div>
@@ -222,7 +228,7 @@
                     <!-- Server Icon -->
                     <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="Icon-Solid"><path id="Vector" fill-rule="evenodd" clip-rule="evenodd" d="M3.00002 5.25C3.00002 4.42157 3.6716 3.75 4.50002 3.75H19.5C20.3284 3.75 21 4.42157 21 5.25V8.25C21 9.07843 20.3284 9.75 19.5 9.75H4.50002C3.6716 9.75 3.00002 9.07843 3.00002 8.25V5.25ZM7.50002 7.5C7.08581 7.5 6.75002 7.16421 6.75002 6.75C6.75002 6.33579 7.08581 6 7.50002 6C7.91423 6 8.25002 6.33579 8.25002 6.75C8.25002 7.16421 7.91423 7.5 7.50002 7.5ZM4.50002 14.25C3.6716 14.25 3.00002 14.9216 3.00002 15.75V18.75C3.00002 19.5784 3.6716 20.25 4.50002 20.25H19.5C20.3284 20.25 21 19.5784 21 18.75V15.75C21 14.9216 20.3284 14.25 19.5 14.25H4.50002ZM7.50002 18C7.08581 18 6.75002 17.6642 6.75002 17.25C6.75002 16.8358 7.08581 16.5 7.50002 16.5C7.91423 16.5 8.25002 16.8358 8.25002 17.25C8.25002 17.6642 7.91423 18 7.50002 18Z" fill="currentColor"></path></g></svg>
                 </a>
-                <span class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Игровой сервер</span>
+                <span data-translate="game_server" class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Игровой сервер</span>
             </div>
 
             <!-- Discord (Official) -->
@@ -230,7 +236,7 @@
                 <a href="https://discord.gg/AUdgfZCrJq" target="_blank" class="flex items-center justify-center w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/5 hover:bg-indigo-500 text-gray-300 hover:text-white transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_0_25px_rgba(99,102,241,0.8)] border border-white/5 hover:border-indigo-400">
                     <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 640 512"><!-- Font Awesome Free 6.4.0 by @fontawesome --><path d="M524.531,69.836a1.5,1.5,0,0,0-.764-.7A485.065,485.065,0,0,0,404.081,32.03a1.816,1.816,0,0,0-1.923.91,337.461,337.461,0,0,0-14.9,30.6,447.848,447.848,0,0,0-134.426,0,309.541,309.541,0,0,0-15.135-30.6,1.89,1.89,0,0,0-1.924-.91A483.689,483.689,0,0,0,116.085,69.137a1.712,1.712,0,0,0-.788.676C39.068,183.651,18.186,294.69,28.43,404.354a2.016,2.016,0,0,0,.765,1.375A487.666,487.666,0,0,0,176.02,479.918a1.9,1.9,0,0,0,2.063-.676A348.2,348.2,0,0,0,208.12,430.4a1.86,1.86,0,0,0-1.019-2.588,321.173,321.173,0,0,1-45.868-21.853,1.885,1.885,0,0,1-.185-3.126c3.082-2.309,6.166-4.711,9.109-7.137a1.819,1.819,0,0,1,1.9-.256c96.229,43.917,200.41,43.917,295.5,0a1.812,1.812,0,0,1,1.924.233c2.944,2.426,6.027,4.855,9.132,7.16a1.884,1.884,0,0,1-.162,3.126,301.407,301.407,0,0,1-45.89,21.83,1.875,1.875,0,0,0-1,2.611,391.055,391.055,0,0,0,30.014,48.815,1.864,1.864,0,0,0,2.063.7A486.048,486.048,0,0,0,610.7,405.729a1.882,1.882,0,0,0,.765-1.352C623.729,277.594,590.933,167.465,524.531,69.836ZM222.491,337.58c-28.972,0-52.844-26.587-52.844-59.239S193.056,219.1,222.491,219.1c29.665,0,53.306,26.82,52.843,59.239C275.334,310.993,251.924,337.58,222.491,337.58Zm195.38,0c-28.971,0-52.843-26.587-52.843-59.239S388.437,219.1,417.871,219.1c29.667,0,53.307,26.82,52.844,59.239C470.715,310.993,447.538,337.58,417.871,337.58Z"/></svg>
                 </a>
-                <span class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Discord</span>
+                <span data-translate="discord" class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Discord</span>
             </div>
 
             <!-- Telegram (Official) -->
@@ -238,7 +244,7 @@
                 <a href="https://t.me/nonagonzone" target="_blank" class="flex items-center justify-center w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/5 hover:bg-sky-400 text-gray-300 hover:text-white transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_0_25px_rgba(56,189,248,0.8)] border border-white/5 hover:border-sky-300">
                      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 496 512"><!-- Font Awesome Free 6.4.0 by @fontawesome --><path d="M248,8C111.033,8,0,119.033,0,256S111.033,504,248,504,496,392.967,496,256,384.967,8,248,8ZM362.952,176.66c-3.732,39.215-19.881,134.378-28.1,178.3-3.476,18.584-10.322,24.816-16.948,25.425-14.4,1.326-25.338-9.517-39.287-18.661-21.827-14.308-34.158-23.215-55.346-37.177-24.485-16.135-8.612-25,5.342-39.5,3.652-3.793,67.107-61.51,68.335-66.746.153-.655.3-3.1-1.154-4.384s-3.59-.849-5.135-.5q-3.283.746-104.608,69.142-14.845,10.194-26.894,9.934c-8.855-.191-25.888-5.006-38.551-9.123-15.531-5.048-27.875-7.717-26.8-16.291q.84-6.7,18.45-13.7,108.446-47.248,144.628-62.3c68.872-28.647,83.183-33.623,92.511-33.789,2.052-.034,6.639.474,9.61,2.885a10.452,10.452,0,0,1,3.53,6.716A43.765,43.765,0,0,1,362.952,176.66Z"/></svg>
                 </a>
-                <span class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Telegram</span>
+                <span data-translate="telegram" class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Telegram</span>
             </div>
 
              <!-- Forum (Icon: Chat Bubbles) -->
@@ -246,7 +252,7 @@
                 <a href="https://forum.nonagonzone.ru/" target="_blank" class="flex items-center justify-center w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/5 hover:bg-teal-500 text-gray-300 hover:text-white transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_0_25px_rgba(20,184,166,0.8)] border border-white/5 hover:border-teal-400">
                     <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M7 8C7 7.44772 7.44772 7 8 7H16C16.5523 7 17 7.44772 17 8C17 8.55228 16.5523 9 16 9H8C7.44772 9 7 8.55228 7 8ZM7 12C7 11.4477 7.44772 11 8 11H14C14.5523 11 15 11.4477 15 12C15 12.5523 14.5523 13 14 13H8C7.44772 13 7 12.5523 7 12ZM4 3C2.34315 3 1 4.34315 1 6V15C1 16.6569 2.34315 18 4 18H5.70711L7.20711 19.5C7.59763 19.8905 8.23079 19.8905 8.62132 19.5L10.1213 18H20C21.6569 18 23 16.6569 23 15V6C23 4.34315 21.6569 3 20 3H4ZM20 5C20.5523 5 21 5.44772 21 6V15C21 15.5523 20.5523 16 20 16H10.8787L9.37868 17.5C9.20464 17.6741 8.95066 17.7554 8.70711 17.7071L7.20711 16H4C3.44772 16 3 15.5523 3 15V6C3 5.44772 3.44772 5 4 5H20Z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
                 </a>
-                <span class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Форум</span>
+                <span data-translate="forum_tooltip" class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Форум</span>
             </div>
 
             <!-- Boosty (Icon: Heart) -->
@@ -255,7 +261,7 @@
                      <!-- Heart Icon -->
                      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.39 20.87a.696.696 0 0 1-.78 0C9.764 19.637 2 14.15 2 8.973c0-6.68 7.85-7.75 10-3.25 2.15-4.5 10-3.43 10 3.25 0 5.178-7.764 10.664-9.61 11.897z" fill="currentColor"/></svg>
                 </a>
-                <span class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Поддержать</span>
+                <span data-translate="support" class="icon-tooltip absolute -top-12 left-1/2 bg-black/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/10 whitespace-nowrap shadow-xl">Поддержать</span>
             </div>
 
         </div>
@@ -266,7 +272,7 @@
         <div class="absolute inset-0 bg-slate-900/30"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center mb-20">
-                <h2 class="text-4xl md:text-5xl font-black mb-6 brand-font text-white tracking-tight">О ПРОЕКТЕ <span class="text-sky-500">NONAGON</span></h2>
+                <h2 data-translate="about_title" class="text-4xl md:text-5xl font-black mb-6 brand-font text-white tracking-tight">О ПРОЕКТЕ <span class="text-sky-500">NONAGON</span></h2>
                 <div class="w-32 h-1.5 bg-gradient-to-r from-sky-500 via-blue-500 to-sky-500 mx-auto rounded-full shadow-[0_0_15px_rgba(14,165,233,0.5)]"></div>
             </div>
             
@@ -276,8 +282,8 @@
                         <div class="w-20 h-20 mb-8 flex items-center justify-center bg-sky-950/50 rounded-2xl group-hover:bg-sky-500/20 transition-colors text-sky-400 border border-sky-500/10">
                             <svg class="w-10 h-10" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 1.75L15.309 8.2918L22.75 9.00628L17.275 14.2082L18.528 21.6507L12 18.25L5.472 21.6507L6.725 14.2082L1.25 9.00628L8.691 8.2918L12 1.75Z"></path></svg>
                         </div>
-                        <h3 class="text-2xl font-bold mb-4 text-white group-hover:text-sky-300 transition-colors">Обширный функционал</h3>
-                        <p class="text-blue-100/60 leading-relaxed">
+                        <h3 data-translate="feature_1_title" class="text-2xl font-bold mb-4 text-white group-hover:text-sky-300 transition-colors">Обширный функционал</h3>
+                        <p data-translate="feature_1_desc" class="text-blue-100/60 leading-relaxed">
                             Удовольствие от игры многократно возрастет благодаря обилию интересных визуальных функций! Наши продукты имеют приятный и удобный дизайн. Простота в использовании для каждого.
                         </p>
                     </div>                
@@ -286,8 +292,8 @@
                         <div class="w-20 h-20 mb-8 flex items-center justify-center bg-indigo-950/50 rounded-2xl group-hover:bg-indigo-500/20 transition-colors text-indigo-400 border border-indigo-500/10">
                             <svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 20H14M4 14H8M16 10H20M12 2C11.4477 2 11 2.44772 11 3V5C11 5.55228 11.4477 6 12 6C12.5523 6 13 5.55228 13 5V3C13 2.44772 12.5523 2 12 2ZM18 10C17.4477 10 17 10.4477 17 11V13C17 13.5523 17.4477 14 18 14C18.5523 14 19 13.5523 19 13V11C19 10.4477 18.5523 10 18 10ZM6 18C5.44772 18 5 18.4477 5 19V21C5 21.5523 5.44772 22 6 22C6.55228 22 7 21.5523 7 21V19C7 18.4477 6.55228 18 6 18Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 17C14.7614 17 17 14.7614 17 12C17 9.23858 14.7614 7 12 7C9.23858 7 7 9.23858 7 12C7 14.7614 9.23858 17 12 17Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                         </div>
-                        <h3 class="text-2xl font-bold mb-4 text-white group-hover:text-indigo-300 transition-colors">Настраиваемый внешний вид</h3>
-                        <p class="text-blue-100/60 leading-relaxed">
+                        <h3 data-translate="feature_2_title" class="text-2xl font-bold mb-4 text-white group-hover:text-indigo-300 transition-colors">Настраиваемый внешний вид</h3>
+                        <p data-translate="feature_2_desc" class="text-blue-100/60 leading-relaxed">
                             Вы можете легко настроить внешний вид игры на любой вкус.
                         </p>
                     </div>                
@@ -295,9 +301,9 @@
     <div class="glass-panel p-10 rounded-3xl hover:border-sky-400/50 transition-all duration-300 group hover:-translate-y-2">
         <div class="w-20 h-20 mb-8 flex items-center justify-center bg-sky-950/50 rounded-2xl group-hover:bg-sky-500/20 transition-colors text-sky-400 border border-sky-500/10">
             <svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M18.8001 18.0001L15.3001 17.5001C14.7001 17.4001 14.1001 17.7001 13.8001 18.2001L12.5001 20.3001C12.3001 20.7001 11.7001 20.7001 11.5001 20.3001L10.2001 18.2001C9.90008 17.7001 9.30008 17.4001 8.70008 17.5001L5.20008 18.0001C5.70008 16.7001 6.20008 15.3001 6.70008 14.0001C7.20008 12.7001 7.70008 11.3001 8.20008 10.0001C8.70008 8.70008 9.20008 7.30008 9.70008 6.00008C10.2001 4.70008 10.7001 3.30008 11.2001 2.00008" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 6C14.2091 6 16 7.79086 16 10C16 12.2091 14.2091 14 12 14C9.79086 14 8 12.2091 8 10C8 7.79086 9.79086 6 12 6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4 text-white group-hover:text-sky-300 transition-colors">Поддержка и Сообщество</h3>
-                        <p class="text-blue-100/60 leading-relaxed">
+        </div>
+                        <h3 data-translate="feature_3_title" class="text-2xl font-bold mb-4 text-white group-hover:text-sky-300 transition-colors">Поддержка и Сообщество</h3>
+                        <p data-translate="feature_3_desc" class="text-blue-100/60 leading-relaxed">
                             Наша команда поддержки всегда готова ответить на любой вопрос и помочь в любой ситуации. Интересная идея? Нашли баг? Напишите нам!
                         </p>
                     </div>
@@ -315,7 +321,7 @@
             <div class="mb-8 flex justify-center space-x-6 opacity-50">
                 <!-- Small footer social icons placeholder if needed -->
             </div>
-            <p class="text-gray-500 text-sm font-light">
+            <p data-translate="footer_rights" class="text-gray-500 text-sm font-light">
                 nonagon.zone &copy; 2023-2025. Все права защищены. <br>
 
             </p>
@@ -411,5 +417,5 @@
             });
         });
     </script>
-</body>
-</html>
+    <script src="script.js"></script>
+</body></html>

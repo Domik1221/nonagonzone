@@ -134,6 +134,18 @@
             50% { transform: translateY(-10px); }
         }
 
-        .animate-float {
-            animation: float 6s ease-in-out infinite;
-        }
+                .animate-float {
+
+                    animation: float 6s ease-in-out infinite;
+
+                }
+
+        
+
+                #lang-switcher {
+
+                    -webkit-tap-highlight-color: transparent;
+
+                }
+
+        
